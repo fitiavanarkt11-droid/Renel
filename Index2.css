@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+:root{
+--grey: (#858585);
+
+}
+html{
+scroll-behavior: smooth;
+}
+
+body{
+ font-family: "Montserrat", sans-serif;
+ margin: 5% 10%;
+}
+.tittle{
+font-size: 30px;
+margin: 0;
+}
+header{
+display: fleX;
+}
+header .left img{
+border-radius: 5px;
+width: 250px;
+}
+header .left img:hover{
+filter: brightness(70%);
+transform: rotate(5deg);
+}
+header .right{
+margin-left: 40pX;
+
+}
+header .right h1{
+font-size: 3.5vw;
+margin: 0;
+}
+
+header .right p{
+color: var(--grey);
+font-size: 1.5vw;
+line-height: 30px;
+
+}
+nav{
+margin-top: 50px;
+}
+#Projects{
+    margin-top: 80px;
+}
+#Projects .Project{
+margin-top: 50px;
+display: flex;
+background-color: black;
+color: white;
+cursor: pointer;
+}
+#Projects .Project img{
+width: 30%;
+
+}
+#Projects .Project .content{
+padding: 40px;
+font-weight: 300;
+}
+#Projects .Project .content p {
+color: grey;
+
+}
+footer {
+margin-top: 80px;
+color: grey;
+align-items: center;
+flex-direction: column;
+display: flex;
+
+}
+
